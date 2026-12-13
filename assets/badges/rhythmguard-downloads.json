@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "package": "stylelint-plugin-rhythmguard",
-  "downloads": 9721,
-  "start": "2026-11-11",
-  "end": "2026-12-10",
-  "fetchedAt": "2026-12-12T07:30:11.298Z",
+  "downloads": 10247,
+  "start": "2026-11-13",
+  "end": "2026-12-12",
+  "fetchedAt": "2026-12-13T07:30:25.632Z",
   "source": "https://api.npmjs.org/downloads/point/last-month/stylelint-plugin-rhythmguard"
 }
